@@ -70,14 +70,14 @@ in {
       vim.viAlias = false;
       vim.vimAlias = true;
       vim = {
-keymaps = [
-  {
-    mode = "t";
-    key = "<Esc><Esc>";
-    action = "<C-\\><C-\\>";
-    desc = "Exit terminal to normal";
-  }
-];   
+        keymaps = [
+          {
+            mode = "t";
+            key = "<Esc><Esc>";
+            action = "<C-\\><C-\\>";
+            desc = "Exit terminal to normal";
+          }
+        ];
         diagnostics.enable = true;
         binds.cheatsheet.enable = true;
         binds.whichKey.enable = true;
@@ -209,7 +209,6 @@ keymaps = [
             lsp.enable = true;
 
             treesitter.enable = true;
-
           };
 
           python = {
@@ -532,10 +531,12 @@ keymaps = [
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   environment.systemPackages = with pkgs; [
+    eduvpn-client
     poppler-utils
     clang
     clang-tools
     unzip
+    wvkbd
     fzf
     thunar
     gtk3
